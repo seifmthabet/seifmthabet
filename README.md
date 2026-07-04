@@ -1,143 +1,188 @@
 <div align="center">
 
-# Seif Mohammed Thabet
+# Hi, I'm Seif Mohammed Thabet 👋
 
-### Backend Engineer • AI Enthusiast • Software Engineering Student
+### Backend Engineer • AI Explorer • Professional Breaker of Production (Only Locally... Hopefully)
 
-Building software with intention, curiosity, and craftsmanship.
+*"I don't just write code. I negotiate with bugs until one of us gives up."*
 
 <p>
-    <a href="https://www.linkedin.com/in/seifmthabet">
-        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-    </a>
-    <a href="mailto:seifmthabet@outlook.com">
-        <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-    </a>
+  <a href="https://www.linkedin.com/in/seifmthabet">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=seifmthabet&style=for-the-badge" />
 </p>
 
 </div>
 
 ---
 
-## About Me
+## Who am I?
 
-```cpp
-class Seif {
-public:
-    string role = "Backend Engineer";
-    string university = "Computer Science Student";
+```ts
+const seif = {
+  role: "Backend Engineer",
+  location: "Egypt 🇪🇬",
+  currentlyDoing: [
+    "Building scalable backend systems",
+    "Teaching computers to think (AI)",
+    "Teaching myself to think better (Software Engineering)"
+  ],
 
-    vector<string> interests = {
-        "Software Engineering",
-        "Backend Development",
-        "Artificial Intelligence",
-        "Distributed Systems",
-        "System Design",
-        "Developer Experience"
-    };
+  lifeMission:
+    "Turn coffee ☕ into reliable software.",
 
-    vector<string> philosophy = {
-        "Understand before building.",
-        "Simple beats clever.",
-        "Consistency compounds.",
-        "Build things that matter."
-    };
+  bugsFixed: Infinity,
+  bugsCreated: Infinity + 1,
+
+  motto:
+    "If it works... I still want to know WHY it works."
 };
 ```
 
-I enjoy understanding systems from the ground up—how they're designed, why they work, and how they scale.
+---
 
-I'm currently focused on becoming an engineer who can build reliable backend systems while continuously exploring AI and modern software architecture.
+## Current Side Quests 🎯
 
-Outside of programming, I volunteer in humanitarian projects, enjoy Linux customization, and believe that learning is a lifelong process.
+* 🏗 Building production-ready backend applications
+* 🤖 Exploring AI beyond the hype
+* 🧠 Learning software engineering from first principles
+* ☁️ Diving into cloud & distributed systems
+* 🐧 Daily driving Linux because suffering builds character
+* 🌍 Contributing to humanitarian volunteer work
+* 📚 Reading documentation that everyone else skips
 
 ---
 
-## Current Focus
+## Tech Arsenal
 
-- Building production-quality backend applications
-- Software Engineering fundamentals
-- System Design & Distributed Systems
-- AI Engineering
-- Cloud & DevOps
-- Open Source
+```text
+Languages
+─────────
+C++ • C# • Python • JavaScript • TypeScript • Java
 
----
+Backend
+───────
+Node.js • Express • .NET • REST APIs
 
-## Tech Stack
+Database
+────────
+MongoDB • PostgreSQL • SQLite
 
-### Languages
-
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python)
-
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js)
-![Express](https://img.shields.io/badge/Express-black?style=flat-square&logo=express)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet)
-
-### Database
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker)
-![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode)
+Tools
+─────
+Git • Docker • Linux • Neovim • VS Code
+```
 
 ---
 
-## Things I Enjoy Building
+## My Development Process
 
-- REST APIs
-- Backend Architectures
-- AI-powered Applications
-- Developer Tools
-- Automation
-- Learning Platforms
-- Open Source Projects
+```mermaid
+flowchart LR
 
----
-
-## Fun Facts
-
-- I use Linux as my primary operating system.
-- I enjoy turning complex ideas into simple systems.
-- I believe good software starts with good architecture.
-- I prefer minimalism over unnecessary complexity.
-- Coffee + Documentation = Happy Engineer ☕
+A[Have an idea 💡]
+--> B[Overengineer it]
+--> C[Read 47 articles]
+--> D[Refactor everything]
+--> E[Question my life choices]
+--> F[Finally deploy 🚀]
+--> G[Find one missing semicolon]
+```
 
 ---
 
-## GitHub Stats
+## Random Facts About Me
+
+* 🐧 I use Linux because I enjoy having complete control over my machine... and occasionally losing audio drivers.
+* ☕ Coffee is optional. Curiosity isn't.
+* 📖 I read documentation for fun.
+* 🏛 I care more about architecture than frameworks.
+* 🎯 I believe consistency beats motivation.
+* 🧩 I enjoy solving problems more than writing code.
+* 🌱 I measure progress in years, not weekends.
+* 🤝 I spend Fridays volunteering because technology should improve lives—not just applications.
+
+---
+
+## My Personality in One Sentence
+
+> I like building things that are simple on the outside, sophisticated on the inside, and useful to real people.
+
+---
+
+## GitHub Statistics
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=seifmthabet&show_icons=true&hide_border=true"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=seifmthabet&show_icons=true&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seifmthabet&layout=compact&hide_border=true"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=seifmthabet&hide_border=true"/>
+
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=seifmthabet&layout=compact&hide_border=true"/>
 
 </p>
 
 ---
 
+## Current Boss Fight
+
+```text
+██████████░░░░░░░░░░  52%
+
+Becoming the engineer
+that my younger self imagined.
+```
+
+---
+
+## Things That Make Me Happy
+
+✔ Clean Architecture
+
+✔ Meaningful Variable Names
+
+✔ Passing Tests
+
+✔ Green CI Pipelines
+
+✔ "LGTM" on Pull Requests
+
+✔ Solving a bug after staring at it for 3 hours
+
+---
+
+## Fun Facts
+
+```diff
++ Enjoys backend development
++ Loves software architecture
++ Thinks "just one more refactor" is a reasonable idea
++ Believes documentation is underrated
++ Sometimes opens 73 browser tabs "for later"
+- Still remembers where all those tabs came from
+```
+
+---
+
 ## Philosophy
 
-> *"The goal isn't to write more code.  
-> The goal is to understand enough to write less—and make it last."*
+> "Anyone can make code work.
+>
+> Great engineers make code understandable.
+>
+> Exceptional engineers make it stay understandable."
 
 ---
 
 <div align="center">
 
-*"Always learning. Always building."*
+### Thanks for visiting!
+
+If my repositories don't impress you...
+
+...at least my commit history is trying. 😄
+
+⭐ Feel free to explore my projects!
 
 </div>
